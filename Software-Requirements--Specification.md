@@ -1,7 +1,7 @@
 #Table of Contents
 
-## Table of Contents
-## Revision History 
+### Table of Contents
+### Revision History 
 ### 1. Introduction
 * 1.1 Purpose 
 * 1.2 Document Conventions 
