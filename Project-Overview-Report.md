@@ -1,6 +1,6 @@
 # Table of Contents
 Table of Contents
-* 1.   Introduction
+### 1. Introduction
 * 1.1   Overview
 * 1.2   Objectives
 * 1.3   Approach
@@ -14,8 +14,8 @@ Table of Contents
 The purpose of this project is to allow the administrator to set conditions for the general user through monitoring their session on the system and their application’s run-time. In administrator mode, the user can monitor the computer’s CPU and RAM performance. These functions can be used for a parent restricting their kid’s usage on the computer as well as for preventing certain programs from overworking their computer, making the product a mix of a computer monitoring system and a parental control application.
 ## 1.2 Objectives
 * Implement a monitoring system that keeps track of certain aspects of the CPU. 
-          * Implement a role-based access system that gives a user different permissions based on their role.
-* An administrator will be able to manage the other user’s time usage and CPU usage.
+* Implement a role-based access system that gives a user different permissions based on their role.
+-           An administrator will be able to manage the other user’s time usage and CPU usage.
 * Merge the two systems so that a user with a higher-level role can create rules that the monitoring system will force a user with a lower-level role to abide by.
 * Recontextualize as a parental control system.  
 
