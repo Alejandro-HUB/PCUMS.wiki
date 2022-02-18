@@ -44,6 +44,15 @@
 # Revision History
 ![image](https://user-images.githubusercontent.com/58063303/154775629-7c01ecf8-509f-4a0d-87df-39d4b19e73c7.png)
 
+***
+# 1. Introduction
 
+## 1.1 Purpose 
+The purpose of this project is to allow the administrator to set conditions for general use through monitoring their session on the system and their application’s run-time. In administrator mode, the user can monitor the computer’s CPU and RAM performance. These functions can be used for a parent restricting their kid’s usage on the computer as well as for preventing certain programs from overworking their computer, making the product a mix of a computer monitoring system and a parental control application.
+
+## 1.2 Document Conventions
+Requirements that are written in a normal font will be high level and necessary for development. Features that are lower priority, will be italicized. This format will show that this is a possible future implementation, which is not essential for our software's functionality. 
+
+## 1.3 Intended Audience and Reading Suggestions
 
 
