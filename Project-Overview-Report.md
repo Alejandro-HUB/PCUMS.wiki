@@ -58,15 +58,15 @@ System.Diagnostics - Closes running processes/applications
 ## 1.5 Milestones and Deliverables
 ## Schedule Completions
 
-### Creating Azure Repository (12/22/2021)
+### Creating Azure Repository (12/22/2021) :white_check_mark:
 * All team members have joined 
 * All team members have access to the same project
 
-### Create the Sign-In Page (1/16/2022)
+### Create the Sign-In Page (1/16/2022) :white_check_mark:
 * The first sign-in page finished
 * The sign-in page allows access to different user roles
 
-### Implement the Role-Based System (2/21/2022)
+### Implement the Role-Based System (2/21/2022) :white_check_mark:
 * Make sure that a user can sign in as a guest or as a higher-level role.
 * Make sure the system creates a session based on the rules set by the high-level role. 
 * Make sure the system does not allow a low-level role to change the rule.
