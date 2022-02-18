@@ -56,33 +56,39 @@ System.Diagnostics - Closes running processes/applications
 ***
 
 ## 1.5 Milestones and Deliverables
-	Schedule Completions
-Creating Azure Repository (12/22/2021)
-All team members have joined 
-All team members have access to the same project
-Create the Sign-In Page (1/16/2022)
-The first sign-in page finished
-The sign-in page allows access to different user roles
-Implement the Role-Based System (2/21/2022)
-Make sure that a user can sign in as a guest or as a higher-level role.
-Make sure the system creates a session based on the rules set by the high-level role. 
-Make sure the system does not allow a low-level role to change the rule.
-Make sure a session key is created so that a user can log back in and change the rules.
-Make sure the rules set by a high-level user are maintained by the system.  
-Finish Status Report 1 and Requirements
-Implement the Monitoring System (3/28/2022)
-Make sure CPU usage is tracked and displayed to the user.
-Through % is gauged in a progress bar and a detailed graph. 
-Finish Status Report 2 and Design.
-Only the administrator will be able to monitor the computer’s status.
-The administrator can set a limit to the basic user’s session in terms of:
-The administrator will be able to set a timed session
-The administrator will be able to set a limit to the CPU usage
-The administrator will be able to set a limit to the RAM usage 
-Contextualize UI (4/2/2022)
-Make sure GUI is kid-friendly. 
-Make sure graphical components display correct messages about the status of the system.
-Make sure  
-Testing and Finishing Touches (4/27/2022)
-Finish Final Report
+## Schedule Completions
+
+### Creating Azure Repository (12/22/2021)
+* All team members have joined 
+* All team members have access to the same project
+
+### Create the Sign-In Page (1/16/2022)
+* The first sign-in page finished
+* The sign-in page allows access to different user roles
+
+### Implement the Role-Based System (2/21/2022)
+* Make sure that a user can sign in as a guest or as a higher-level role.
+* Make sure the system creates a session based on the rules set by the high-level role. 
+* Make sure the system does not allow a low-level role to change the rule.
+* Make sure a session key is created so that a user can log back in and change the rules.
+* Make sure the rules set by a high-level user are maintained by the system.  
+* Finish Status Report 1 and Requirements
+
+### Implement the Monitoring System (3/28/2022)
+* Make sure CPU usage is tracked and displayed to the user.
+* Through % is gauged in a progress bar and a detailed graph. 
+* Finish Status Report 2 and Design.
+* Only the administrator will be able to monitor the computer’s status.
+* The administrator can set a limit to the basic user’s session in terms of:
+* The administrator will be able to set a timed session
+* The administrator will be able to set a limit to the CPU usage
+* The administrator will be able to set a limit to the RAM usage
+ 
+### Contextualize UI (4/2/2022)
+* Make sure GUI is kid-friendly. 
+* Make sure graphical components display correct messages about the status of the system.
+* Make sure  
+
+### Testing and Finishing Touches (4/27/2022)
+* Finish Final Report
 ***
