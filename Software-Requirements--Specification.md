@@ -65,7 +65,7 @@ With the help of our software, a consumer will enjoy both them and their guests 
 
 # 3. External Interface Requirements
 
-
+## 3.1 User Interfaces
 
 
 
