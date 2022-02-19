@@ -88,5 +88,8 @@ The current design of the product includes navigations that indicate clearly wha
 * This form has a button with a gear on it which usually corresponds to settings, and in this case, it does too. The user can view their current settings for the session. Again for easy navigation, the product includes buttons that say exactly what they will accomplish and have clear names such as "Go back to sign in".
 
 ## 3.2 Hardware Interfaces
-This application was built for computers with Windows as their operating system. This software interacts directly with the hardware because it is measuring the amount of RAM and CPU usage that the processes running on the machine are using. We built our application's features based on this % of the utilization of the hardware, which based on the number our product either will give warning messages, terminate processes, or sign out the user. Our application will not have a database, we will be using a text file to store all the information used by the user. 
+This application was built for computers with Windows as their operating system. This software interacts directly with the hardware because it is measuring the amount of RAM and CPU usage that the processes running on the machine are using. Our product will use the % for the utilization of each process for certain features. Our product will Our application will not have a database, we will be using a text file to store all the information used by the user. 
+
+## 3.3 Software Interfaces
+We built our application's features based on this % of the utilization of the hardware, which based on the number our product either will give warning messages, terminate processes, or sign out the user.
 
