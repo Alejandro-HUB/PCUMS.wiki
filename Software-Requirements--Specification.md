@@ -71,7 +71,13 @@ The current design of the product includes navigations that indicate clearly wha
 ### User settings form:
 ![image](https://user-images.githubusercontent.com/58063303/154781030-1544f1ef-3a7b-4983-bbc6-86bead125005.png)
 
-* The following form includes a bigger button in the middle which will begin the main feature of our software. The other buttons are labeled with the exact task that they will accomplish when clicked.
+* The following form includes a bigger button in the middle which will begin the main feature of our software. The other buttons are labeled with the exact task that they will accomplish when clicked. The session rules are listed as dropdowns to indicate that the value can be changed.
+
+### Login Form:
+![image](https://user-images.githubusercontent.com/58063303/154781087-32825490-ac51-4a51-8761-c5f9ec9bfb6e.png)
+* The login form has two radio buttons that correspond to the two user types. A guest will be able to sign in with the session ID that an admin provides.
+
+
 
 
 
