@@ -117,3 +117,13 @@ Our software will not be using any network protocols or any communication standa
 * When the user reaches their timed session limit they will be logged out of the account.
 
 ## 5.2 Safety Requirements
+There are no safety requirements for our software because it is designed to protect your hardware.
+
+## 5.3 Security Requirements
+* Each Administrator has a login and password
+* There is a System Administrator that cannot be deleted and manages the other Administrators
+* The System Administrator can give the other Administrators access to certain forms and to edit/delete other Admins except for the System Admin
+* A guest/normal user will be given a Session ID unique to each Admin
+* The Session ID will be randomized each time an Admin changes their rules for a Session
+* The guest/normal user will not have access to Session Rules or any Administrator Forms
+* The guest/normal user will be given a Session ID to access the Administrator's computer with certain Session Rules set by the Admin
