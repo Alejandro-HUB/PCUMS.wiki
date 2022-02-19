@@ -63,6 +63,8 @@ We chose to develop this application because it will enhance a user's experience
 
 With the help of our software, a consumer will enjoy both them and their guests using their system without damaging it by reaching process thresholds harmful to the computer. The system administrator will make sure that their computer is managed and cared for to their needs through a user-friendly GUI that is simple to navigate and which gives feedback that will keep the user informed about every status of the product.
 
+***
+
 # 3. External Interface Requirements
 
 ## 3.1 User Interfaces
@@ -85,5 +87,6 @@ The current design of the product includes navigations that indicate clearly wha
 ![image](https://user-images.githubusercontent.com/58063303/154781340-a8e3d2c3-fa50-423e-b319-49c2045731c8.png)
 * This form has a button with a gear on it which usually corresponds to settings, and in this case, it does too. The user can view their current settings for the session. Again for easy navigation, the product includes buttons that say exactly what they will accomplish and have clear names such as "Go back to sign in".
 
-
+## 3.2 Hardware Interfaces
+This application was built for computers with Windows as their operating system. This software interacts directly with the hardware because it is measuring the amount 
 
