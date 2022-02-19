@@ -83,7 +83,7 @@ The current design of the product includes navigations that indicate clearly wha
 
 ### Main PCUMS Form
 ![image](https://user-images.githubusercontent.com/58063303/154781340-a8e3d2c3-fa50-423e-b319-49c2045731c8.png)
-
+* This form has a button with a gear on it which usually corresponds to settings, and in this case, it does too. The user can view their current settings for the session. Again for easy navigation, the product includes buttons that say exactly what they will accomplish and have clear names such as "Go back to sign in".
 
 
 
