@@ -138,6 +138,6 @@ There are no safety requirements for our software because it is designed to prot
 1. Once our software has its first release, it will be open source. Anyone will be able to access our software from my GitHub to download it and use it on their System.
 *Testability:
 1. Each administrator can sign in to our software, set session rules, get a session id, and then test a session using that session id.
-*Usability:
+* Usability:
 1. Our software is usable because it has clear labels and form names that tell the user what each of our features does. 
 2. Our software is useful because it accomplishes exactly what we advertise.
