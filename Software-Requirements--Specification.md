@@ -57,7 +57,14 @@ Requirements that are written in a normal font will be high level and necessary 
 The intended audience for this requirements document is future programmers that would work to either maintain our application or wish to develop a similar software product. Knowing the architecture as well of the design of a software application is essential for developers as well for the customer/project manager that requested the product. In this case, Dr. Greg Simco is our base target audience because he requested the development of this application. The goal is that through this document, he will get a clear view of what our vision is for this application. The overview, as well as the requirements, should give a clear picture and answer any questions about our software product. 
 
 ## 1.4 Product Scope
-The goal for this project is to create a Windows Software Application using C# .Net Framework 4.7.2 for both the front and back end of our product. This software will allow an admin user to both monitor their PC's status and manage their normal user's PC usage. 
+The goal for this project is to create a Windows Software Application using C# .Net Framework 4.7.2 for both the front and back end of our product. This software will allow an admin user to monitor their PC's status. This will help a system administrator mitigate their CPU and RAM usage for no throttling while working. This application's limiting features can also be used for a parent to limit their kid's run-time in the System. 
+
+We chose to develop this application because it will enhance a user's experience while using their computer. Users such as those who want to use their computer's capabilities without damaging their system will want to use our product. Our app will educate consumers about a process's RAM and GPU usage because it will send user-friendly messages to the GUI when certain thresholds set by the system administrator are reached. 
+
+With the help of our software, a consumer will enjoy both them and their guests using their system without damaging it by reaching process thresholds harmful to the computer. The system administrator will make sure that their computer is managed and cared for to their needs through a user-friendly GUI that is simple to navigate and which gives feedback that will keep the user informed about every status of the product.
+
+# 3. External Interface Requirements
+
 
 
 
