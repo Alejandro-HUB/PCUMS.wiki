@@ -134,7 +134,7 @@ There are no safety requirements for our software because it is designed to prot
 2. An Admin will have to learn what each form they access is for which will be simple because each Form and Button has a comprehensive and informative label.
 * **Availability:**
 1. There are 3 types of users for our Software: System Admin, Admin, and guest/normal user. Each user will have different access levels to each functionality of our application.
-* **Portability: **
+* **Portability:**
 1. Once our software has its first release, it will be open source. Anyone will be able to access our software from my GitHub to download it and use it on their System.
 * **Testability:**
 1. Each administrator can sign in to our software, set session rules, get a session id, and then test a session using that session id.
