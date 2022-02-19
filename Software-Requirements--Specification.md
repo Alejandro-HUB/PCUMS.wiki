@@ -94,4 +94,4 @@ This application was built for computers with Windows as their operating system.
 Our application will not have a database, we will be using a text file to store all the information used by the consumer. The software will edit, write, and delete as needed from the text file for each particular task. 
 
 ## 3.4  Communications Interfaces
-
+Our software will not be using any network protocols or any communication standards. In terms of security, only the admins can set rules for the guest users and only the system admin can manage the other admins. Moreover, the guest/normal user will need certain Session IDs to use the computer which they will obtain from the administrators. Each time an admin signs in a new Session ID will be generated.
