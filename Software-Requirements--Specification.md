@@ -51,8 +51,10 @@
 The purpose of this project is to allow the administrator to set conditions for general use through monitoring their session on the system and their application’s run-time. In administrator mode, the user can monitor the computer’s CPU and RAM performance. These functions can be used for a parent restricting their kid’s usage on the computer as well as for preventing certain programs from overworking their computer, making the product a mix of a computer monitoring system and a parental control application.
 
 ## 1.2 Document Conventions
-Requirements that are written in a normal font will be high level and necessary for development. Features that are lower priority, will be italicized. This format will show that this is a possible future implementation, which is not essential for our software's functionality. 
+Requirements that are written in a normal font will be high level and necessary for development. Features that are lower priority, will be italicized. This format will show that a feature is a possible future implementation, which is not essential for our software's current functionality. 
 
 ## 1.3 Intended Audience and Reading Suggestions
+The intended audience for this requirements document is future programmers that would work to either maintain our application or wish to develop a similar software product. Knowing the architecture as well of the design of a software application is essential for developers as well for the customer/project manager that requested the product. In this case, Dr. Greg Simco is our base target audience because he requested the development of this application. The goal is that through this document, he will get a clear view of what our vision is for this application. The overview, as well as the requirements, should give a clear picture and answer any questions about our software product. 
+
 
 
