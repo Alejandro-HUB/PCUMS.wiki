@@ -66,6 +66,12 @@ With the help of our software, a consumer will enjoy both them and their guests 
 # 3. External Interface Requirements
 
 ## 3.1 User Interfaces
+The current design of the product includes navigations that indicate clearly what they are for which will help the user navigate our product in a simple way. Moreover, buttons are grayed out when they are not accessible in certain conditions. This is an initial design that will not reflect the final release of the software.
+
+User settings form:
+![image](https://user-images.githubusercontent.com/58063303/154780945-97d89689-6460-4c71-a961-25bc8bc965f7.png)
+
+The following form includes a bigger button in the middle which will begin the main feature of our software. The other buttons are labeled with the exact task that they will accomplish when clicked.
 
 
 
