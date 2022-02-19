@@ -101,4 +101,4 @@ Our software will not be using any network protocols or any communication standa
 # 5. Other Nonfunctional Requirements
 
 ## 5.1 Performance Requirements
-
+Our software does have performance requirements because once the CPU limit is reached, the user will get logged out of their Windows account and all the processes that they were running will be terminated. Moreover, if the user is approaching the CPU limit then they will get 1 message with a warning. The same rule will be applied to the RAM. Lastly, when the user reaches their timed session limit they will be logged out of the account.
