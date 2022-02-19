@@ -130,14 +130,14 @@ There are no safety requirements for our software because it is designed to prot
 
 ## 5.4 Software Quality Attributes
 * Adaptability:
-** A guest/normal user will adapt easily to our system because they only need to enter a Session ID to use the Administrator's computer.
-** An Admin will have to learn what each form they access is for which will be simple because each Form and Button has a comprehensive and informative label.
+1. A guest/normal user will adapt easily to our system because they only need to enter a Session ID to use the Administrator's computer.
+2. An Admin will have to learn what each form they access is for which will be simple because each Form and Button has a comprehensive and informative label.
 * Availability:
-** There are 3 types of users for our Software: System Admin, Admin, and guest/normal user. Each user will have different access levels to each functionality of our application.
+1. There are 3 types of users for our Software: System Admin, Admin, and guest/normal user. Each user will have different access levels to each functionality of our application.
 * Portability: 
-** Once our software has its first release, it will be open source. Anyone will be able to access our software from my GitHub to download it and use it on their System.
+1. Once our software has its first release, it will be open source. Anyone will be able to access our software from my GitHub to download it and use it on their System.
 *Testability:
-** Each administrator can sign in to our software, set session rules, get a session id, and then test a session using that session id.
+1. Each administrator can sign in to our software, set session rules, get a session id, and then test a session using that session id.
 *Usability:
-** Our software is usable because it has clear labels and form names that tell the user what each of our features does. 
-** Our software is useful because it accomplishes exactly what we advertise.
+1. Our software is usable because it has clear labels and form names that tell the user what each of our features does. 
+2. Our software is useful because it accomplishes exactly what we advertise.
