@@ -101,7 +101,7 @@ Our software will not be using any network protocols or any communication standa
 # 5. Other Nonfunctional Requirements
 
 ## 5.1 Performance Requirements
-# Performance requirements needed to run our Software:
+### Performance requirements needed to run our Software:
 **Supported Operating System(s)**
 * Windows 8, Windows 8.1, Windows 10
 
@@ -110,7 +110,7 @@ Our software will not be using any network protocols or any communication standa
 * Hard Drive: 128GB+ Solid State Disk (SSD) with at least 50GB of free disk space
 * Memory: 8 GB
 
-# Performance requirements needed to access certain features/rules:
+### Performance requirements needed to access certain features/rules:
 * Once the CPU limit is reached, the user will get logged out of their Windows account and all the processes that they were running will be terminated. 
 * If the user is approaching the CPU limit then they will get 1 message with a warning. 
 * The same rule as CPU will be applied to the RAM. 
