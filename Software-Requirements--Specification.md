@@ -77,6 +77,12 @@ The current design of the product includes navigations that indicate clearly wha
 ![image](https://user-images.githubusercontent.com/58063303/154781087-32825490-ac51-4a51-8761-c5f9ec9bfb6e.png)
 * The login form has two radio buttons that correspond to the two user types. A guest will be able to sign in with the session ID that an admin provides.
 
+### User Management Form:
+![image](https://user-images.githubusercontent.com/58063303/154781255-652c7c31-4e2c-414f-9284-a472bb276a52.png)
+* This form has a delete button for each user. The delete all button is only accessible by the system admins, which means that regular admins will have this button grayed out. Once clicked it will say "are you sure you want to delete all users?".
+
+### Main PCUMS Form
+![image](https://user-images.githubusercontent.com/58063303/154781340-a8e3d2c3-fa50-423e-b319-49c2045731c8.png)
 
 
 
