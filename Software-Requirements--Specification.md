@@ -142,5 +142,5 @@ There are no safety requirements for our software because it is designed to prot
 * Our software is usable because it has clear labels and form names that tell the user what each of our features does. 
 * Our software is useful because it accomplishes exactly what we advertise.
 
-### 5.5 Business Rules
+## 5.5 Business Rules
 These are already listed under Security Requirements
