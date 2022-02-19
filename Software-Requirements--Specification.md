@@ -56,5 +56,9 @@ Requirements that are written in a normal font will be high level and necessary 
 ## 1.3 Intended Audience and Reading Suggestions
 The intended audience for this requirements document is future programmers that would work to either maintain our application or wish to develop a similar software product. Knowing the architecture as well of the design of a software application is essential for developers as well for the customer/project manager that requested the product. In this case, Dr. Greg Simco is our base target audience because he requested the development of this application. The goal is that through this document, he will get a clear view of what our vision is for this application. The overview, as well as the requirements, should give a clear picture and answer any questions about our software product. 
 
+## 1.4 Product Scope
+The goal for this project is to create a Windows Software Application using C# .Net Framework 4.7.2 for both the front and back end of our product. This software will allow an admin user to both monitor their PC's status and manage their normal user's PC usage. 
+
+
 
 
